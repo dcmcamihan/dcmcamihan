@@ -21,7 +21,41 @@ I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications an
 
 <br>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/stack-light.png"><img src="./assets/about/stack-dark.png" alt="Stack. What I build with. Languages: Java, Python, JavaScript, TypeScript, Kotlin, C#, C++, HTML, CSS. Web and backend: React, Vite, Tailwind CSS, Node.js, Express, FastAPI, MySQL. AI and machine learning: PyTorch, TensorFlow Lite, MediaPipe, Hugging Face, Gemini. Design and tools: Figma, Canva, Git, Arduino." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/head-light.png"><img src="./assets/stack/head-dark.png" alt="Stack. What I build with." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hr-light.png"><img src="./assets/stack/hr-dark.png" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/label-r1-light.png"><img src="./assets/stack/label-r1-dark.png" alt="Languages" width="174" height="88"></picture>
+<a href="https://docs.oracle.com/en/java/" title="Java"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/java-light.png"><img src="./assets/stack/java-dark.png" alt="Java" width="56" height="88" title="Java"></picture></a>
+<a href="https://docs.python.org/3/" title="Python"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/python-light.png"><img src="./assets/stack/python-dark.png" alt="Python" width="56" height="88" title="Python"></picture></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/js-light.png"><img src="./assets/stack/js-dark.png" alt="JavaScript" width="56" height="88" title="JavaScript"></picture></a>
+<a href="https://www.typescriptlang.org/docs/" title="TypeScript"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/ts-light.png"><img src="./assets/stack/ts-dark.png" alt="TypeScript" width="56" height="88" title="TypeScript"></picture></a>
+<a href="https://kotlinlang.org/docs/home.html" title="Kotlin"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/kotlin-light.png"><img src="./assets/stack/kotlin-dark.png" alt="Kotlin" width="56" height="88" title="Kotlin"></picture></a>
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/csharp-light.png"><img src="./assets/stack/csharp-dark.png" alt="C#" width="56" height="88" title="C#"></picture></a>
+<a href="https://isocpp.org/" title="C++"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/cpp-light.png"><img src="./assets/stack/cpp-dark.png" alt="C++" width="56" height="88" title="C++"></picture></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/html-light.png"><img src="./assets/stack/html-dark.png" alt="HTML" width="56" height="88" title="HTML"></picture></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/css-light.png"><img src="./assets/stack/css-dark.png" alt="CSS" width="56" height="88" title="CSS"></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hr-light.png"><img src="./assets/stack/hr-dark.png" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/label-r2-light.png"><img src="./assets/stack/label-r2-dark.png" alt="Web and backend" width="174" height="88"></picture>
+<a href="https://react.dev/" title="React"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/react-light.png"><img src="./assets/stack/react-dark.png" alt="React" width="56" height="88" title="React"></picture></a>
+<a href="https://vite.dev/guide/" title="Vite"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/vite-light.png"><img src="./assets/stack/vite-dark.png" alt="Vite" width="56" height="88" title="Vite"></picture></a>
+<a href="https://tailwindcss.com/docs" title="Tailwind CSS"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/tailwind-light.png"><img src="./assets/stack/tailwind-dark.png" alt="Tailwind CSS" width="56" height="88" title="Tailwind CSS"></picture></a>
+<a href="https://nodejs.org/en/docs" title="Node.js"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/node-light.png"><img src="./assets/stack/node-dark.png" alt="Node.js" width="56" height="88" title="Node.js"></picture></a>
+<a href="https://expressjs.com/" title="Express"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/express-light.png"><img src="./assets/stack/express-dark.png" alt="Express" width="56" height="88" title="Express"></picture></a>
+<a href="https://fastapi.tiangolo.com/" title="FastAPI"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/fastapi-light.png"><img src="./assets/stack/fastapi-dark.png" alt="FastAPI" width="56" height="88" title="FastAPI"></picture></a>
+<a href="https://dev.mysql.com/doc/" title="MySQL"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/mysql-light.png"><img src="./assets/stack/mysql-dark.png" alt="MySQL" width="56" height="88" title="MySQL"></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hr-light.png"><img src="./assets/stack/hr-dark.png" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/label-r3-light.png"><img src="./assets/stack/label-r3-dark.png" alt="AI and machine learning" width="174" height="88"></picture>
+<a href="https://pytorch.org/" title="PyTorch"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/pytorch-light.png"><img src="./assets/stack/pytorch-dark.png" alt="PyTorch" width="56" height="88" title="PyTorch"></picture></a>
+<a href="https://www.tensorflow.org/lite" title="TensorFlow Lite"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/tf-light.png"><img src="./assets/stack/tf-dark.png" alt="TensorFlow Lite" width="56" height="88" title="TensorFlow Lite"></picture></a>
+<a href="https://developers.google.com/mediapipe" title="MediaPipe"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/google-light.png"><img src="./assets/stack/google-dark.png" alt="MediaPipe" width="56" height="88" title="MediaPipe"></picture></a>
+<a href="https://huggingface.co/" title="Hugging Face"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hf-light.png"><img src="./assets/stack/hf-dark.png" alt="Hugging Face" width="56" height="88" title="Hugging Face"></picture></a>
+<a href="https://ai.google.dev/" title="Gemini API"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/gemini-light.png"><img src="./assets/stack/gemini-dark.png" alt="Gemini API" width="56" height="88" title="Gemini API"></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hr-light.png"><img src="./assets/stack/hr-dark.png" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/label-r4-light.png"><img src="./assets/stack/label-r4-dark.png" alt="Design and tools" width="174" height="88"></picture>
+<a href="https://help.figma.com/" title="Figma"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/figma-light.png"><img src="./assets/stack/figma-dark.png" alt="Figma" width="56" height="88" title="Figma"></picture></a>
+<a href="https://www.canva.com/help/" title="Canva"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/canva-light.png"><img src="./assets/stack/canva-dark.png" alt="Canva" width="56" height="88" title="Canva"></picture></a>
+<a href="https://git-scm.com/doc" title="Git"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/git-light.png"><img src="./assets/stack/git-dark.png" alt="Git" width="56" height="88" title="Git"></picture></a>
+<a href="https://docs.arduino.cc/" title="Arduino"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/arduino-light.png"><img src="./assets/stack/arduino-dark.png" alt="Arduino" width="56" height="88" title="Arduino"></picture></a>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack/hr-light.png"><img src="./assets/stack/hr-dark.png" alt="" width="100%"></picture>
 
 <br>
 
@@ -39,8 +73,8 @@ I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications an
 </picture>
 
 <br>
-<br>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/sunwave-light.png"><img src="./assets/footer/sunwave-dark.png" alt="A dotted sun rising and setting over a slowly drifting dotted wave" width="100%"></picture>
 
 ---
 
