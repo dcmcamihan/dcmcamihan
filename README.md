@@ -1,8 +1,8 @@
 <a href="https://dcmcamihan.github.io/e-portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png">
-    <img src="./assets/banner-dark.png" alt="Welcome to Dianna's GitHub. Computer Science student turning ideas into clear interfaces and intelligent software." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-ht-wave-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-ht-wave-light.png">
+    <img src="./assets/banner-ht-wave-dark.png" alt="Dianna's GitHub. Hello, world." width="100%">
   </picture>
 </a>
 
