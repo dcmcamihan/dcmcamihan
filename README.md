@@ -6,18 +6,16 @@
   </picture>
 </a>
 
-## About
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/hero-light.png"><img src="./assets/about/hero-dark.png" alt="About. Hello, world. A dotted globe marking Davao City, Philippines." width="100%"></picture>
 
-I'm **Dianna Claire Marie Amihan**, a web developer from Davao City, Philippines.
+I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications and explore applied AI and machine learning, and I like what I make to feel as good as it works.
 
-I build web applications and explore applied AI and machine learning. I care about the whole process, from understanding a problem to designing, building and testing the solution, and I like what I make to feel as good as it works.
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/info-light.png"><img src="./assets/about/info-dark.png" alt="Based in Davao City, Philippines. Focus: web development, UI/UX design, AI and machine learning. Approach: from understanding the problem to designing, building and testing. Always learning, always building." width="100%"></picture>
 
-Always learning, always building. Say hi if you'd like to connect or collaborate.
-
-
-**Focus** &nbsp;Web development · UI/UX design · Artificial intelligence · Machine learning
-
-**Find me** &nbsp;[Portfolio](https://dcmcamihan.github.io/e-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dianna-claire-marie-amihan-29ab23293) · [Email](mailto:diannaclairemarie.amihan@gmail.com) · [Credly](https://www.credly.com/users/dianna-claire-marie-amihan)
+<a href="https://dcmcamihan.github.io/e-portfolio/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/btn-portfolio-light.png"><img src="./assets/about/btn-portfolio-dark.png" alt="Portfolio" height="45"></picture></a>
+<a href="https://www.linkedin.com/in/dianna-claire-marie-amihan-29ab23293"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/btn-linkedin-light.png"><img src="./assets/about/btn-linkedin-dark.png" alt="LinkedIn" height="45"></picture></a>
+<a href="mailto:diannaclairemarie.amihan@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/btn-email-light.png"><img src="./assets/about/btn-email-dark.png" alt="Email" height="45"></picture></a>
+<a href="https://www.credly.com/users/dianna-claire-marie-amihan"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/btn-credly-light.png"><img src="./assets/about/btn-credly-dark.png" alt="Credly" height="45"></picture></a>
 
 <br>
 
