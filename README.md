@@ -6,43 +6,22 @@
   </picture>
 </a>
 
-## About me
+## About
 
-`> whoami`
+I'm **Dianna Claire Marie Amihan**, a web developer from Davao City, Philippines.
 
-<img src="./assets/coding.gif" alt="Pixel art of hands typing on a laptop" width="300" align="right">
+I build web applications and explore applied AI and machine learning. I care about the whole process, from understanding a problem to designing, building and testing the solution, and I like what I make to feel as good as it works.
 
-Hi, I'm **Dianna Claire Marie Amihan**, a Computer Science student at Mapúa Malayan Colleges Mindanao in Davao City, Philippines.
+Always learning, always building. Say hi if you'd like to connect or collaborate.
 
-I build web applications and work on AI and machine learning projects. I enjoy the whole process, from understanding the problem and planning a solution to building and testing it. I also care about how things look and feel, so a lot of my work starts in Figma.
 
-I like turning ideas into something that actually *runs*.
+**Focus** &nbsp;Web development · UI/UX design · Artificial intelligence · Machine learning
 
-<br clear="right">
-
-<img src="./assets/avatar-pixel.gif" alt="Pixel art avatar of Dianna" width="240" align="left">
+**Find me** &nbsp;[Portfolio](https://dcmcamihan.github.io/e-portfolio/) · [LinkedIn](https://www.linkedin.com/in/dianna-claire-marie-amihan-29ab23293) · [Email](mailto:diannaclairemarie.amihan@gmail.com) · [Credly](https://www.credly.com/users/dianna-claire-marie-amihan)
 
 <br>
 
-**Focus areas**<br>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/focus/web-light.svg"><img src="./assets/focus/web.svg" alt="Web development" height="40"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/focus/uiux-light.svg"><img src="./assets/focus/uiux.svg" alt="UI/UX design" height="40"></picture><br>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/focus/ai-light.svg"><img src="./assets/focus/ai.svg" alt="Artificial intelligence" height="40"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/focus/ml-light.svg"><img src="./assets/focus/ml.svg" alt="Machine learning" height="40"></picture>
-
-**Find me on**<br>
-<a href="https://dcmcamihan.github.io/e-portfolio/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/contact/portfolio-light.svg"><img src="./assets/contact/portfolio.svg" alt="Portfolio" height="40"></picture></a>
-<a href="https://www.linkedin.com/in/dianna-claire-marie-amihan-29ab23293"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/contact/linkedin-light.svg"><img src="./assets/contact/linkedin.svg" alt="LinkedIn" height="40"></picture></a>
-<a href="mailto:diannaclairemarie.amihan@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/contact/email-light.svg"><img src="./assets/contact/email.svg" alt="Email" height="40"></picture></a>
-<a href="https://www.credly.com/users/dianna-claire-marie-amihan"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/contact/credly-light.svg"><img src="./assets/contact/credly.svg" alt="Credly" height="40"></picture></a>
-
-<br clear="left">
-
-<br>
-
-## Toolbox
-
-`> ls ~/tools`
+## Stack
 
 **Languages**<br>
 <a href="https://docs.oracle.com/en/java/" title="Java"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/openjdk-light.svg"><img src="./assets/icons/openjdk.svg" alt="Java" title="Java" width="52" height="52"></picture></a>
@@ -79,9 +58,7 @@ I like turning ideas into something that actually *runs*.
 
 <br>
 
-## GitHub stats
-
-`> git log --since="1 year ago"`
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/activity-dark.svg">
@@ -97,11 +74,6 @@ I like turning ideas into something that actually *runs*.
 <br>
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-pet-dark.gif">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-pet-light.gif">
-  <img src="./assets/pixel-pet-dark.gif" alt="Pixel art cat walking along the grass" width="100%">
-</picture>
 
 ---
 
