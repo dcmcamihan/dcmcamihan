@@ -6,6 +6,8 @@
   </picture>
 </a>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/divider-light.png"><img src="./assets/about/divider-dark.png" alt="" width="100%"></picture>
+
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/hero-light.png"><img src="./assets/about/hero-dark.png" alt="About. Hello, world. A dotted globe marking Davao City, Philippines." width="100%"></picture>
 
 I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications and explore applied AI and machine learning, and I like what I make to feel as good as it works.
