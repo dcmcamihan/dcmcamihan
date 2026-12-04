@@ -1,8 +1,8 @@
 <a href="https://dcmcamihan.github.io/e-portfolio/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-ht-wave-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-ht-wave-light.png">
-    <img src="./assets/banner-ht-wave-dark.png" alt="Dianna's GitHub. Hello, world." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-center-dither-transparent-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-center-dither-transparent-light.png">
+    <img src="./assets/banner-center-dither-transparent-dark.png" alt="Dianna's GitHub. Hello, world." width="100%">
   </picture>
 </a>
 
