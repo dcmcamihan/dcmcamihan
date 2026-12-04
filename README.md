@@ -64,12 +64,7 @@ I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications an
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/stats/activity-light.svg">
-  <img src="./assets/stats/activity-dark.svg" alt="Weekly contribution activity over the last 12 months" width="60%">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats/languages-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats/languages-light.svg">
-  <img src="./assets/stats/languages-dark.svg" alt="Top languages across my repositories" width="39%">
+  <img src="./assets/stats/activity-dark.svg" alt="Contributions over the last 12 months and top languages" width="100%">
 </picture>
 
 <br>
