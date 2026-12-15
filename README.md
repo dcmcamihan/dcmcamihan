@@ -74,7 +74,7 @@ I'm **Dianna Claire Marie Amihan**. I build web applications and explore applied
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/horizon-light.png"><img src="./assets/footer/horizon-dark.png" alt="The curved horizon of a dotted globe slowly turning beneath a glowing sunrise" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/horizon-v2-light.png"><img src="./assets/footer/horizon-v2-dark.png" alt="The curved horizon of a dotted globe slowly turning beneath a glowing sunrise" width="100%"></picture>
 
 ---
 
