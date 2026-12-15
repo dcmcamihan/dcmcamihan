@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/divider-light.png"><img src="./assets/about/divider-dark.png" alt="" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/hero-light.png"><img src="./assets/about/hero-dark.png" alt="About. Hello, world. A dotted globe centred on Southeast Asia" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/hero-spin-light.webp"><img src="./assets/about/hero-spin-dark.webp" alt="About. Hello, world. A dotted globe slowly rotating" width="100%"></picture>
 
 I'm **Dianna Claire Marie Amihan**. I build web applications and explore applied AI and machine learning, and I like what I make to feel as good as it works.
 
@@ -74,7 +74,7 @@ I'm **Dianna Claire Marie Amihan**. I build web applications and explore applied
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/horizon-v2-light.png"><img src="./assets/footer/horizon-v2-dark.png" alt="The curved horizon of a dotted globe slowly turning beneath a glowing sunrise" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/horizon-spin2-light.webp"><img src="./assets/footer/horizon-spin2-dark.webp" alt="The curved horizon of a dotted globe slowly turning beneath a glowing sunrise" width="100%"></picture>
 
 ---
 
