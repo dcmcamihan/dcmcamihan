@@ -74,7 +74,7 @@ I'm **Dianna Claire Marie Amihan**. I build web applications and explore applied
 <br>
 <br>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/sunwave-light.png"><img src="./assets/footer/sunwave-dark.png" alt="A dotted sun rising and setting over a slowly drifting dotted wave" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer/horizon-light.png"><img src="./assets/footer/horizon-dark.png" alt="The curved horizon of a dotted globe slowly turning beneath a glowing sunrise" width="100%"></picture>
 
 ---
 
