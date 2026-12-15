@@ -10,7 +10,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/hero-light.png"><img src="./assets/about/hero-dark.png" alt="About. Hello, world. A dotted globe marking Davao City, Philippines." width="100%"></picture>
 
-I'm **Dianna Claire Marie Amihan**, a web developer. I build web applications and explore applied AI and machine learning, and I like what I make to feel as good as it works.
+I'm **Dianna Claire Marie Amihan**. I build web applications and explore applied AI and machine learning, and I like what I make to feel as good as it works.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/about/info-light.png"><img src="./assets/about/info-dark.png" alt="Based in Davao City, Philippines. Focus: web development, UI/UX design, AI and machine learning. Approach: from understanding the problem to designing, building and testing. Always learning, always building." width="100%"></picture>
 
