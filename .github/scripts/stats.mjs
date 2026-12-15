@@ -157,7 +157,7 @@ function activityCard(data, t) {
   // languages: two columns, label + dotted bar
   const langs = languageShares(data.repos);
   const topShare = langs[0] ? langs[0][1] : 1;
-  const gapX = 48, colW = (W - PAD * 2 - gapX) / 2, rowY0 = 440, rowH = 54;
+  const gapX = 48, colW = (W - PAD * 2 - gapX) / 2, rowY0 = 466, rowH = 66;
   let langSvg = "";
   langs.forEach(([name, share], i) => {
     const cx = PAD + (i % 2) * (colW + gapX), cy = rowY0 + Math.floor(i / 2) * rowH;
@@ -172,7 +172,7 @@ function activityCard(data, t) {
 <g fill="${t.track}">${track}</g><g fill="${t.dot}">${fill}</g>\n`;
   });
 
-  const H = rowY0 + Math.ceil(langs.length / 2) * rowH - 8;
+  const H = rowY0 + Math.ceil(langs.length / 2) * rowH - 16;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <title>Contributions over the last 12 months and top languages</title>
 <text x="${PAD}" y="40" font-family="${MONO}" font-size="12" letter-spacing="2" fill="${t.muted}">ACTIVITY / LAST 12 MONTHS</text>
@@ -183,8 +183,8 @@ function activityCard(data, t) {
 <g fill="${t.track}">${base}</g>
 ${endPt ? `<circle cx="${f1(endPt[0])}" cy="${f1(endPt[1])}" r="7" fill="none" stroke="${t.dot}" stroke-width="1.2"/>` : ""}
 <g font-family="${MONO}" font-size="11" letter-spacing="1.5" fill="${t.muted}">${labels}</g>
-<line x1="${PAD}" y1="${yBase + 52}" x2="${W - PAD}" y2="${yBase + 52}" stroke="${t.rule}"/>
-<text x="${PAD}" y="${yBase + 86}" font-family="${MONO}" font-size="11" letter-spacing="2" fill="${t.muted}">TOP LANGUAGES / ACROSS MY REPOSITORIES</text>
+<line x1="${PAD}" y1="${yBase + 56}" x2="${W - PAD}" y2="${yBase + 56}" stroke="${t.rule}"/>
+<text x="${PAD}" y="${yBase + 94}" font-family="${MONO}" font-size="11" letter-spacing="2" fill="${t.muted}">TOP LANGUAGES / ACROSS MY REPOSITORIES</text>
 ${langSvg}</svg>`;
 }
 
